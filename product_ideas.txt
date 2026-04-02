@@ -1,3 +1,5 @@
 Startup Ideas
 =============
 1. AI-powered portfolio tracker
+2. Crypto tax automation tool
+3. On-chain analytics dashboard
